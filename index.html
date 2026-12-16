@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이원준의 포트폴리오 | LeeWonJun</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="sections.js" defer></script>
+  <script src="page.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>이원준의 포트폴리오</h1>
+    <p>AI를 활용해 반복되는 업무를 줄이는 서비스를 만들고, 개발·클라우드·네트워크·보안 분야를 함께 공부하고 있습니다.</p>
+    <nav aria-label="바로가기">
+      <a href="#project">프리멘토</a> · <a href="#records">프로젝트 내용 검색</a> ·
+      <a href="#about">자기소개</a> · <a href="https://github.com/eofhs">GitHub</a>
+    </nav>
+
+    <section id="project">
+      <h2>프로젝트 및 활동</h2>
+      <h3>프리멘토</h3>
+      <p><strong>신입사원이 회사 업무를 배우는 AI 멘토·문서 사전 검수 서비스</strong></p>
+      <ul>
+        <li><strong>기간</strong> 2026.11 ~ 진행 중 (개인 프로젝트)</li>
+        <li><strong>현재 단계</strong> 시제품 v27 개발 및 AI 에이전트 기반 가상 검증</li>
+        <li><strong>검증 범위</strong> 규칙 기반 응답과 모의 AI로 시험했습니다. 실제 Claude API 연동과 기업 환경에서의 검증은 아직 진행하지 않았습니다.</li>
+      </ul>
+
+      <div id="records">
+        <label for="query">프로젝트 내용 검색</label>
+        <div class="search">
+          <input type="search" id="query" placeholder="예시  SQLite, 정답률" autocomplete="off" aria-controls="results">
+          <button type="button" id="reset">검색 초기화</button>
+        </div>
+        <p id="count" role="status"></p>
+        <div id="results"></div>
+        <template id="section-template">
+          <article>
+            <h4>
+              <button type="button" class="toggle">
+                <span class="title"></span>
+                <span class="summary"></span>
+              </button>
+            </h4>
+            <div class="body"></div>
+          </article>
+        </template>
+        <noscript>검색과 펼치기에는 JavaScript가 필요합니다. <a href="before/premento.md">기존 프로젝트 내용 읽기</a></noscript>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>자기소개</h2>
+      <p>컴퓨터공학부에서 공부하는 이원준입니다. 현재 신입사원의 온보딩을 지원하는 프리멘토를 만들고 있습니다.</p>
+      <h3>배우고 있는 기술</h3>
+      <ul>
+        <li>Python, C, C++, JavaScript</li>
+        <li>HTML과 CSS, Linux, 네트워크 기초</li>
+        <li>생성형 AI를 활용한 학습 및 개발</li>
+      </ul>
+      <h3>교육 및 수료</h3>
+      <p><strong>K-Shield 주니어 기초 3차 수료</strong> (2026.07.01 ~ 2026.07.31, 80시간)<br>
+         리눅스·윈도우 기초, 네트워크, 기초 보안을 학습하고 실습했습니다.</p>
+    </section>
+    <footer><a href="https://github.com/eofhs">GitHub @eofhs</a> · <a href="https://eofhs.github.io/">기존 포트폴리오</a> · <a href="#">맨 위로</a></footer>
+  </main>
+</body>
+</html>
